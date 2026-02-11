@@ -1,0 +1,14 @@
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\bin\Debug\net9.0\VideojuegoPOO.exe
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\bin\Debug\net9.0\VideojuegoPOO.deps.json
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\bin\Debug\net9.0\VideojuegoPOO.runtimeconfig.json
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\bin\Debug\net9.0\VideojuegoPOO.dll
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\bin\Debug\net9.0\VideojuegoPOO.pdb
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\obj\Debug\net9.0\VideojuegoPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\obj\Debug\net9.0\VideojuegoPOO.AssemblyInfoInputs.cache
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\obj\Debug\net9.0\VideojuegoPOO.AssemblyInfo.cs
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\obj\Debug\net9.0\VideojuegoPOO.csproj.CoreCompileInputs.cache
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\obj\Debug\net9.0\VideojuegoPOO.dll
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\obj\Debug\net9.0\refint\VideojuegoPOO.dll
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\obj\Debug\net9.0\VideojuegoPOO.pdb
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\obj\Debug\net9.0\VideojuegoPOO.genruntimeconfig.cache
+C:\Users\MSI THIN\Desktop\Repaso POO\VideojuegoPOO\obj\Debug\net9.0\ref\VideojuegoPOO.dll
